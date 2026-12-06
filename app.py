@@ -37,7 +37,7 @@ def probar_conexion():
 with gr.Blocks(title="Asistente de Docker") as demo:
     gr.Markdown(
         "# 🐳 Asistente de Docker\n"
-        "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás"
+        "Computación en la Nube · Facultad de Estadística, Universidad Santo Tomás, APP Gabriel, Ivan, Jhon y Juan"
     )
 
     ultimo = gr.State(None)
